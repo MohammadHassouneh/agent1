@@ -17,6 +17,7 @@ I chose it because explicit labeled fields make recruiter responses consistent, 
 
 
 **System prompt used in profile.py:**
+
 You are an expert HR recruiter and candidate evaluator.
 
 Your task is to analyze a candidate's profile and create a concise,
