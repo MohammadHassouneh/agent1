@@ -50,6 +50,7 @@ OUTPUT RULES:
 - Return plain text only.
 
 **User prompt template used in profile.py:**
+
 Here is the candidate profile to summarize:
 
 {candidate_profile}
@@ -57,4 +58,5 @@ Here is the candidate profile to summarize:
 Write a structured summary following the format defined in your instructions.
 
 **What would happen without the system prompt:**
+
 Without the system prompt, the model would lack explicit constraints on structure, tone, factual accuracy, and output length. The candidate summary could therefore vary between responses and include unsupported details or extra text.
