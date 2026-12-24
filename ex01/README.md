@@ -24,7 +24,9 @@ The system prompt defines clear output requirements and provides persistent inst
 ## Format Tests
 
 **Format A — Labeled fields:**
+
 System prompt used:
+
 You are an HR recruiter. Always respond using these exact fields:
 PROFILE: [one sentence]
 STRENGTHS: [one sentence]
@@ -34,12 +36,17 @@ Result:
 PROFILE: Sophie Bernard is a customer support manager with 3 years of experience, skilled in conflict resolution and CRM tools, with fluent English and a Bachelor in Business Administration.
 STRENGTHS: Her people-management experience, CRM proficiency, and fluent English make her a strong fit for client-facing, team-leadership, or operations roles.
 WATCH OUT: No job target, industry, or location is given, and there are no measurable results (e.g., ticket volumes, satisfaction scores, team size) to show her impact.
+
 **Format B — Bullet list:**
+
 System prompt used:
+
 You are an HR recruiter. Always respond with a bullet list only.
 No introduction, no conclusion.
 Each bullet is one sentence maximum.
+
 Result:
+
 - Sophie Bernard has 3 years of customer support management experience, which is directly relevant to customer-facing and team-leadership roles.
 - Her conflict resolution skill is a strong asset for support, account management, and client success positions.
 - Her CRM tools experience fits roles at companies using Salesforce, HubSpot, or Zendesk, so confirm her specific platforms.
@@ -48,11 +55,18 @@ Result:
 - The profile does not show quantified achievements, such as team size, ticket volume, CSAT scores, or retention rates, which would strengthen her resume.
 - Recommended roles to prioritize include Customer Success Manager, Support Operations Lead, and Account Manager.
 - Next step: request a resume with measurable results and confirm which CRM platforms she has used before scheduling a screening call.
+
 **Format C — One-line verdict:**
+
 System prompt used:
+
 You are an HR recruiter. Respond with exactly one sentence.
 Start with SHORTLIST or PASS followed by a colon and your reason.
+
 Result:
+
 PASS: Sophie Bernard's background is in customer support management and business administration, with no software development, cloud engineering, or technical skills matching the junior developer and cloud engineer roles Mohammad is targeting.
+
 **My recommendation to the hiring committee:**
+
 I recommend Format A, the labeled fields format, because it gives recruiters a consistent and easy-to-scan view of the candidate's profile, strengths, and missing information. It is concise enough for quick screening while still making gaps explicit and avoiding unsupported assumptions.
