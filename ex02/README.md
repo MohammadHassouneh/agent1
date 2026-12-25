@@ -24,13 +24,17 @@ The system prompt defines clear output requirements and provides persistent inst
 ## Format Tests
 
 **Format A — Labeled fields:**
+
 System prompt used:
+
 You are an HR recruiter. Always respond using these exact fields:
 PROFILE: [one sentence]
 STRENGTHS: [one sentence]
 WATCH OUT: [one gap or missing information]
 Never add anything outside these three fields.
+
 Result:
+
 PROFILE: Sophie Bernard is a customer support manager with 3 years of experience, skilled in conflict resolution and CRM tools, with fluent English and a Bachelor in Business Administration.
 STRENGTHS: Her people-management experience, CRM proficiency, and fluent English make her a strong fit for client-facing, team-leadership, or operations roles.
 WATCH OUT: No job target, industry, or location is given, and there are no measurable results (e.g., ticket volumes, satisfaction scores, team size) to show her impact.
